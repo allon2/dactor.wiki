@@ -66,6 +66,7 @@ cn.ymotel.dactor.core.MessageDispatcher是交易流转的核心接口类
  strategy默认使用ringBuffer的BlockingWaitStrategy策略进行调度，如果交易量比较大，可调整此策略。  
  bufferSize默认使用1024。   
  threadNumber默认使用CPU个数的线程数。   
+ ## 其他默认Actor说明
  cn.ymotel.dactor.message.Message.Actor,所有需要在执行的交易都必须继承此接口。   
  public Object HandleMessage(Message message) throws Exception;程序通过调用HandleMessage对象,如果返回的不是message对象或者为NULL,则认为此交易是异步执行,不再自行调度。由异步交易在收到请求后，自己调用将Message再此放入队列中。  
  cn.ymotel.dactor.action.PlaceholderActor 交易为特殊交易，用来将当前队列暂存，并调用子交易。  
