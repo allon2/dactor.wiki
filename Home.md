@@ -93,7 +93,7 @@ cn.ymotel.dactor.action.netty.aysnsocket.TcpClientActor 提供的异步调用net
      </actor>
  ```
  以上交易的交易流程图如下
- ![Image text](https://github.com/allon2/dactor/wiki/raw/master/randomTxt2.png)
+ ![Image text](https://github.com/allon2/dactor/master/wiki/randomTxt2.png)
 以上的完整例子都可在example中得到
 
  
