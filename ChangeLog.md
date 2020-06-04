@@ -57,5 +57,5 @@
 &emsp;优化程序逻辑  
 1.0.3版本  
 &emsp;Message增加setUser和getUser对象  
-1.0.2版本
+1.0.2版本   
 &emsp;初始化版本
